@@ -1,0 +1,13 @@
+{
+  "name": "learn-ts",
+  "version": "1.0.0",
+  "scripts": {
+    "types": "bun run 01_types/practice.ts",
+    "generics": "bun run 02_generics/practice.ts",
+    "utility": "bun run 03_utility_types/practice.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/bun": "latest"
+  }
+}
